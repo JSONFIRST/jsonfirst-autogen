@@ -1,0 +1,31 @@
+{
+  "name": "jsonfirst-autogen",
+  "version": "1.0.0",
+  "description": "JSONFIRST intent layer for AutoGen — structured JSON intent governance for multi-agent AutoGen pipelines",
+  "main": "index.js",
+  "keywords": [
+    "autogen",
+    "microsoft-autogen",
+    "multi-agent",
+    "ai-agents",
+    "jsonfirst",
+    "jdon",
+    "structured-output",
+    "json-intent",
+    "llm",
+    "agent-framework",
+    "ai-automation",
+    "prompt-engineering"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "JSONFIRST",
+    "email": "support@jsonfirst.com",
+    "url": "https://jsonfirst.com"
+  },
+  "homepage": "https://jsonfirst.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsonfirst/jsonfirst-autogen"
+  }
+}
